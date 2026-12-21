@@ -1,14 +1,14 @@
 {
   "format": "xxj-backup-cloud-manifest",
   "version": 1,
-  "uploadedAt": "2026-10-19T15:30:18.269Z",
+  "uploadedAt": "2026-12-21T11:38:47.931Z",
   "branch": "main",
   "mode": "single",
   "parts": [
     {
       "index": 1,
       "path": "mxj-backup-latest.zip",
-      "bytes": 11479446,
+      "bytes": 11447026,
       "moduleIds": [
         "masks",
         "personas",
